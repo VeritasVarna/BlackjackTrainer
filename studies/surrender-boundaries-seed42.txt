@@ -1,0 +1,20 @@
+Late surrender · 14 v T · index +3 · 1000 trials per target
+TC bucket +2, actual mean +2.554: H minus Rh = +0.01400 ± 0.05278 (2 paired SE)
+TC bucket +3, actual mean +3.467: H minus Rh = +0.01300 ± 0.05256 (2 paired SE)
+TC bucket +4, actual mean +4.410: H minus Rh = -0.02900 ± 0.05153 (2 paired SE)
+Late surrender · 15 v T · index +0 · 1000 trials per target
+TC bucket -1, actual mean -0.547: H minus Rh = -0.00200 ± 0.05195 (2 paired SE)
+TC bucket +0, actual mean +0.547: H minus Rh = +0.00400 ± 0.05271 (2 paired SE)
+TC bucket +1, actual mean +1.460: H minus Rh = -0.05000 ± 0.05052 (2 paired SE)
+Late surrender · 15 v 9 · index +2 · 1000 trials per target
+TC bucket +1, actual mean +1.460: H minus Rh = +0.01800 ± 0.05300 (2 paired SE)
+TC bucket +2, actual mean +2.554: H minus Rh = -0.01400 ± 0.05233 (2 paired SE)
+TC bucket +3, actual mean +3.467: H minus Rh = -0.01800 ± 0.05163 (2 paired SE)
+Late surrender · 15 v A · index +1 · 1000 trials per target
+TC bucket +0, actual mean +0.547: H minus Rh = +0.04200 ± 0.05385 (2 paired SE)
+TC bucket +1, actual mean +1.460: H minus Rh = -0.01300 ± 0.05179 (2 paired SE)
+TC bucket +2, actual mean +2.554: H minus Rh = -0.02600 ± 0.05185 (2 paired SE)
+Late surrender · 16 v T · index -3 · 1000 trials per target
+TC bucket -4, actual mean -3.467: H minus Rh = -0.00700 ± 0.05179 (2 paired SE)
+TC bucket -3, actual mean -2.554: H minus Rh = +0.00100 ± 0.05241 (2 paired SE)
+TC bucket -2, actual mean -1.460: H minus Rh = +0.00200 ± 0.05264 (2 paired SE)
